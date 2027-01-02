@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 720" width="900" height="720">
+  <rect width="900" height="720" fill="#f9edcf"/>
+  <circle fill="#f75020" cx="536" cy="298" r="208"/>
+  <path fill="#183ca0" d="M0 334H900V720H0Z"/>
+  <g fill="none" stroke="#f9edcf" stroke-width="10">
+  <path transform="translate(0 0)" d="M-30 399 Q100 311 220 399T470 399T720 399T970 399"/>
+  <path transform="translate(0 28)" d="M-30 399 Q100 311 220 399T470 399T720 399T970 399"/>
+  <path transform="translate(0 56)" d="M-30 399 Q100 311 220 399T470 399T720 399T970 399"/>
+  <path transform="translate(0 84)" d="M-30 399 Q100 311 220 399T470 399T720 399T970 399"/>
+  <path transform="translate(0 112)" d="M-30 399 Q100 311 220 399T470 399T720 399T970 399"/>
+  <path transform="translate(0 140)" d="M-30 399 Q100 311 220 399T470 399T720 399T970 399"/>
+  <path transform="translate(0 168)" d="M-30 399 Q100 311 220 399T470 399T720 399T970 399"/>
+  <path transform="translate(0 196)" d="M-30 399 Q100 311 220 399T470 399T720 399T970 399"/>
+  <path transform="translate(0 224)" d="M-30 399 Q100 311 220 399T470 399T720 399T970 399"/>
+  <path transform="translate(0 252)" d="M-30 399 Q100 311 220 399T470 399T720 399T970 399"/>
+  <path transform="translate(0 280)" d="M-30 399 Q100 311 220 399T470 399T720 399T970 399"/>
+  <path transform="translate(0 308)" d="M-30 399 Q100 311 220 399T470 399T720 399T970 399"/>
+  <path transform="translate(0 336)" d="M-30 399 Q100 311 220 399T470 399T720 399T970 399"/>
+  <path transform="translate(0 364)" d="M-30 399 Q100 311 220 399T470 399T720 399T970 399"/>
+  <path transform="translate(0 392)" d="M-30 399 Q100 311 220 399T470 399T720 399T970 399"/>
+  <path transform="translate(0 420)" d="M-30 399 Q100 311 220 399T470 399T720 399T970 399"/>
+  </g>
+  <g fill="#183ca0">
+    <path d="M100 186q45-10 82 11q30-39 85-45q-47 25-71 77q-40-33-96-43Z"/>
+    <path d="M194 112q30-9 52 5q25-30 59-31q-36 17-50 54q-23-21-61-28Z"/>
+  </g>
+</svg>

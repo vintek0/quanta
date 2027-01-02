@@ -1,0 +1,83 @@
+/* Palette and type. These values apply only to Inkroom. */
+body.inkroom {
+  --paper: #fbf7ec;
+  --ink: #191b22;
+  --accent: #153eb1;
+  --display: Georgia, 'Times New Roman', serif;
+  --text: 'Helvetica Neue', Arial, sans-serif;
+  --gutter: clamp(18px, 5vw, 84px);
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 1.125rem/1.5 var(--text);
+}
+.inkroom :is(.ink-bar, .ink-edit, #ink-main, .ink-end) {
+  box-sizing: border-box;
+  max-width: 1480px;
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+  overflow-wrap: anywhere;
+}
+.inkroom #ink-main { display: block; padding-block: clamp(2rem, 6vw, 6rem); min-height: 56vh; }
+.inkroom :is(.ink-bar, .ink-edit, #ink-main, .ink-end) a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-decoration-thickness: .07em;
+  text-underline-offset: .22em;
+}
+.inkroom a:hover { text-decoration-style: double; }
+.inkroom :focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+.inkroom .ink-skip {
+  position: absolute; top: -12rem; left: 1rem; padding: 1rem;
+  background: var(--ink); color: var(--paper); z-index: 10;
+}
+.inkroom .ink-skip:focus { top: 1rem; }
+.inkroom :is(.ink-bar, .ink-end, .ink-next, figcaption) {
+  display: flex; align-items: center; justify-content: space-between;
+  flex-wrap: wrap; gap: .75rem 1.25rem;
+}
+.inkroom .ink-bar { border-bottom: 1px solid; padding-block: 1.25rem; }
+.inkroom .ink-bar a.ink-mark { font: bold 2rem/1 var(--text); letter-spacing: -.065em; color: var(--ink); text-decoration: none; }
+.inkroom .ink-mark span { color: var(--accent); }
+.inkroom .ink-bar nav, .inkroom .ink-edit { display: flex; flex-wrap: wrap; gap: 0 1.25rem; font-size: 1rem; }
+.inkroom .ink-bar nav a, .inkroom .ink-edit a { display: inline-flex; align-items: center; min-height: 44px; }
+.inkroom .ink-bar nav a { color: var(--ink); text-decoration: none; }
+.inkroom .ink-bar nav a:hover { text-decoration: underline; }
+.inkroom .ink-end { border-top: 1px solid; padding-block: 2rem; font-size: .94rem; }
+.inkroom :is(.ink-hero, .ink-intro, .ink-pair) {
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(1.75rem, 4vw, 5rem);
+}
+.inkroom .ink-hero { grid-template-columns: minmax(0, 4fr) minmax(0, 5fr); align-items: center; }
+.inkroom .ink-intro { align-items: end; margin-bottom: 3rem; }
+.inkroom #ink-main h1, .inkroom #ink-main h2 {
+  font-family: var(--display); font-weight: 400; letter-spacing: -.055em; text-wrap: balance;
+}
+.inkroom #ink-main h1 { font-size: clamp(3.1rem, 7vw, 7.6rem); line-height: .99; margin: 0; }
+.inkroom #ink-main h2 { font-size: clamp(2rem, 4vw, 4rem); line-height: 1.1; margin: 1.3em 0 .5em; }
+.inkroom .ink-label, .inkroom figcaption span {
+  font: 600 .8rem/1.55 var(--text); letter-spacing: .1em; text-transform: uppercase;
+}
+.inkroom .ink-label { color: var(--accent); margin: 0 0 1.25rem; }
+.inkroom .ink-intro > div, .inkroom .ink-deck { font-size: clamp(1.25rem, 1.9vw, 1.8rem); line-height: 1.35; max-width: 34ch; }
+.inkroom .ink-deck { margin-block: 1.6rem 2.2rem; }
+.inkroom figure { margin: 0; }
+.inkroom #ink-main :is(img, video) { display: block; max-width: 100%; height: auto; }
+.inkroom #ink-main figure :is(img, video) { width: 100%; }
+.inkroom figcaption { margin-top: 1rem; font-size: 1rem; }
+.inkroom .ink-copy p { max-width: 63ch; }
+.inkroom .ink-copy > .ink-next { border-top: 1px solid; margin-top: 3rem; padding-top: 1.5rem; max-width: none; }
+.inkroom details { padding-block: 1.15rem; border-top: 1px solid; }
+.inkroom details:last-of-type { border-bottom: 1px solid; }
+.inkroom summary { cursor: pointer; }
+.inkroom summary, .inkroom .blog-title h3 { font: normal clamp(1.5rem, 3vw, 2.6rem)/1.3 var(--display); }
+.inkroom .ink-notes .blog-date { border-top: 1px solid; padding-top: 1.8rem; margin-top: 2rem; font-size: .92rem; }
+.inkroom .ink-notes .blog-title h3 { margin: .5rem 0; }
+.inkroom .ink-notes .blog-actions { margin-top: .75rem; }
+@media (max-width: 800px) {
+  .inkroom :is(.ink-hero, .ink-intro, .ink-pair) { grid-template-columns: minmax(0, 1fr); }
+  .inkroom .ink-hero h1 { max-width: 12ch; }
+  .inkroom .ink-bar nav { column-gap: 1rem; }
+  .inkroom .ink-pair > div h2 { margin-top: 1rem; }
+  .inkroom .ink-intro { margin-bottom: 2rem; }
+}

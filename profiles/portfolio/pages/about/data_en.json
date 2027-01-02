@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "node_add": "admin",
+    "node_edit": "admin",
+    "node_delete": "admin",
+    "node_view": "anonymous"
+  },
+  "title": "The studio",
+  "teaser": "We are a two-person workshop for design and print.",
+  "body": "<p>One of us draws the shapes. The other tests them on a hand press. Halfway through a job we swap seats.</p>\n<p>Our first proof is always made at the size the reader will hold it. That is where a cover becomes a book and a poster becomes a sign.</p>\n<p>[LINK|title=Meet our collaborators →:partners]</p>",
+  "author": "administrator",
+  "timestamp": 1735819200,
+  "status": "node-status-published",
+  "thumbnail": null
+}

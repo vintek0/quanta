@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "node_add": "admin",
+    "node_edit": "admin",
+    "node_delete": "admin",
+    "node_view": "anonymous"
+  },
+  "title": "Tide Press",
+  "teaser": "Three book covers from one rolling wave.",
+  "body": "<figure><img src=\"/assets/inkroom/tide.svg\" alt=\"An orange sun over a cobalt sea of nested waves\" width=\"900\" height=\"720\"><figcaption>Identity · Print</figcaption></figure>\n<div class=\"ink-pair\"><div><h2>The brief</h2><p>A coastal publisher needed a series that was easy to spot from across a small shop. Each title gets a different crop of the same wave.</p></div><div><h2>In print</h2><p>We left a narrow strip of bare paper above the horizon. Folded around the spine, that strip lines up across all three books.</p></div></div>\n<p class=\"ink-next\">[LINK|title=Next · Arc Room →:arcroom]</p>",
+  "author": "administrator",
+  "timestamp": 1735819200,
+  "status": "node-status-published",
+  "thumbnail": null
+}

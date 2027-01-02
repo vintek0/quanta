@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "node_add": "admin",
+    "node_edit": "admin",
+    "node_delete": "admin",
+    "node_view": "anonymous"
+  },
+  "title": "Press notes",
+  "teaser": "Short observations from the workbench.",
+  "body": "",
+  "author": "administrator",
+  "timestamp": 1735819200,
+  "status": "node-status-published",
+  "thumbnail": null
+}

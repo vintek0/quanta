@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "node_add": "admin",
+    "node_edit": "admin",
+    "node_delete": "admin",
+    "node_view": "anonymous"
+  },
+  "title": "The fold test",
+  "teaser": "What a blank sheet can tell you about a book.",
+  "body": "<p>Fold eight sheets in half, put one inside another, then run a finger down the open edge. The middle sheets stick out. Trim them flush and the inner pages get narrower.</p>\n<p>On the Tide Press covers, a paper dummy showed that the sun would almost touch the edge. We moved it in by the width of a pencil.</p>",
+  "author": "administrator",
+  "timestamp": 1736596800,
+  "status": "node-status-published",
+  "thumbnail": null
+}

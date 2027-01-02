@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "node_add": "admin",
+    "node_edit": "admin",
+    "node_delete": "admin",
+    "node_view": "anonymous"
+  },
+  "title": "Ink on paper.",
+  "teaser": "We design identities, objects and printed matter for publishers, galleries and record labels.",
+  "body": "<h2>More from the press</h2>\n<div class=\"ink-pair\"><figure>\n  <img src=\"/assets/inkroom/arc.svg\" alt=\"A lilac arch and a lime staircase against dark aubergine\" width=\"900\" height=\"720\">\n  <figcaption><span>02 / Signage · Exhibitions</span> [LINK|title=Arc Room ↗:arcroom]</figcaption>\n</figure>\n<figure>\n  <img src=\"/assets/inkroom/night.svg\" alt=\"A lemon-yellow radial record sleeve over red with a black spindle\" width=\"900\" height=\"720\">\n  <figcaption><span>03 / Packaging · Art direction</span> [LINK|title=Night Shift ↗:nightshift]</figcaption>\n</figure></div>",
+  "author": "administrator",
+  "timestamp": 1735819200,
+  "status": "node-status-published",
+  "thumbnail": null
+}

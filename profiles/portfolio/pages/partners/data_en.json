@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "node_add": "admin",
+    "node_edit": "admin",
+    "node_delete": "admin",
+    "node_view": "anonymous"
+  },
+  "title": "Partners",
+  "teaser": "The people who help the work leave the studio.",
+  "body": "<h2>Reed Bindery</h2><p>Thread sewing and short-run binding for Tide Press.</p>\n<h2>Step Works</h2><p>Letter cutting and wayfinding fabrication for Arc Room.</p>\n<h2>Late Edition</h2><p>Spot-colour screen printing for Night Shift.</p>",
+  "author": "administrator",
+  "timestamp": 1735819200,
+  "status": "node-status-published",
+  "thumbnail": null
+}

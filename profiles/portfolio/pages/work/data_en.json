@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "node_add": "admin",
+    "node_edit": "admin",
+    "node_delete": "admin",
+    "node_view": "anonymous"
+  },
+  "title": "Selected work",
+  "teaser": "Three commissions, from the first pencil mark to the last folded sheet.",
+  "body": "<div class=\"ink-pair\"><figure>\n  <img src=\"/assets/inkroom/tide.svg\" alt=\"An orange sun over a cobalt sea of nested waves\" width=\"900\" height=\"720\">\n  <figcaption><span>01 / Identity · Print</span> [LINK|title=Tide Press ↗:tidepress]</figcaption>\n</figure>\n<figure>\n  <img src=\"/assets/inkroom/arc.svg\" alt=\"A lilac arch and a lime staircase against dark aubergine\" width=\"900\" height=\"720\">\n  <figcaption><span>02 / Signage · Exhibitions</span> [LINK|title=Arc Room ↗:arcroom]</figcaption>\n</figure>\n<figure>\n  <img src=\"/assets/inkroom/night.svg\" alt=\"A lemon-yellow radial record sleeve over red with a black spindle\" width=\"900\" height=\"720\">\n  <figcaption><span>03 / Packaging · Art direction</span> [LINK|title=Night Shift ↗:nightshift]</figcaption>\n</figure></div>",
+  "author": "administrator",
+  "timestamp": 1735819200,
+  "status": "node-status-published",
+  "thumbnail": null
+}

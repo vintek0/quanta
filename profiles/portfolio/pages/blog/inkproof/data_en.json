@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "node_add": "admin",
+    "node_edit": "admin",
+    "node_delete": "admin",
+    "node_view": "anonymous"
+  },
+  "title": "One red, two papers",
+  "teaser": "An afternoon comparing the same ink on coated and uncoated stock.",
+  "body": "<p>We put half a dozen red proofs under a north-facing window. The red on uncoated paper looked closer to brick. The glossy sheet held the bright red we wanted for Night Shift.</p>\n<p>Then we took both into the record shop. Under the warm lamps, the difference nearly disappeared. We chose the quieter sheet for its feel.</p>",
+  "author": "administrator",
+  "timestamp": 1737288000,
+  "status": "node-status-published",
+  "thumbnail": null
+}

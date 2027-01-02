@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "node_add": "admin",
+    "node_edit": "admin",
+    "node_delete": "admin",
+    "node_view": "anonymous"
+  },
+  "title": "What we make",
+  "teaser": "Choose a starting point. We will agree on the format and the number of proofs before the first sketch.",
+  "body": "<details><summary>Visual identity</summary><p>A wordmark, a type scale, colour samples and a short guide to putting them together.</p></details>\n<details><summary>Print and packaging</summary><p>Covers, sleeves, catalogues and packaging. We check a folded dummy and a colour proof with the printer.</p></details>\n<details><summary>Spaces and signs</summary><p>Visitor routes, entrance signs and exhibition graphics tested in place at full size.</p></details>\n<p>[LINK|title=Discuss a project ↗:contact]</p>",
+  "author": "administrator",
+  "timestamp": 1735819200,
+  "status": "node-status-published",
+  "thumbnail": null
+}

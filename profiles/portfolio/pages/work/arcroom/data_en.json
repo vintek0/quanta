@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "node_add": "admin",
+    "node_edit": "admin",
+    "node_delete": "admin",
+    "node_view": "anonymous"
+  },
+  "title": "Arc Room",
+  "teaser": "A gallery guide that works from the stairs.",
+  "body": "<figure><img src=\"/assets/inkroom/arc.svg\" alt=\"A lilac arch and a lime staircase against dark aubergine\" width=\"900\" height=\"720\"><figcaption>Signage · Exhibitions</figcaption></figure>\n<div class=\"ink-pair\"><div><h2>The brief</h2><p>The first room is upstairs, out of sight of the street. Visitors kept walking past the entrance.</p></div><div><h2>In print</h2><p>We repeated the stair silhouette on a pavement sign, a folded guide and the gallery wall. The last step on the guide doubles as an arrow toward the door.</p></div></div>\n<p class=\"ink-next\">[LINK|title=Next · Night Shift →:nightshift]</p>",
+  "author": "administrator",
+  "timestamp": 1735819200,
+  "status": "node-status-published",
+  "thumbnail": null
+}

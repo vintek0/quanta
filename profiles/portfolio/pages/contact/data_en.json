@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "node_add": "admin",
+    "node_edit": "admin",
+    "node_delete": "admin",
+    "node_view": "anonymous"
+  },
+  "title": "Write to us",
+  "teaser": "Tell us what you are making, how many copies you need and when the first one has to be ready.",
+  "body": "<p><a href=\"mailto:hello@example.com\">hello@example.com ↗</a></p>\n<p>This sample address is reserved for demonstration. Replace it before launching your portfolio.</p>",
+  "author": "administrator",
+  "timestamp": 1735819200,
+  "status": "node-status-published",
+  "thumbnail": null
+}

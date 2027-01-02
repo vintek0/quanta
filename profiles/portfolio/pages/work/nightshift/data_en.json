@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "node_add": "admin",
+    "node_edit": "admin",
+    "node_delete": "admin",
+    "node_view": "anonymous"
+  },
+  "title": "Night Shift",
+  "teaser": "A sleeve for the last record of the evening.",
+  "body": "<figure><img src=\"/assets/inkroom/night.svg\" alt=\"A lemon-yellow radial record sleeve over red with a black spindle\" width=\"900\" height=\"720\"><figcaption>Packaging · Art direction</figcaption></figure>\n<div class=\"ink-pair\"><div><h2>The brief</h2><p>A small record label wanted a design you could recognise while flicking through a crate. Only the top edge would be visible.</p></div><div><h2>In print</h2><p>A wheel of yellow strokes runs off the top of the sleeve. The two sides use the same printing plate, rotated a quarter turn on the back.</p></div></div>\n<p class=\"ink-next\">[LINK|title=Next · Tide Press →:tidepress]</p>",
+  "author": "administrator",
+  "timestamp": 1735819200,
+  "status": "node-status-published",
+  "thumbnail": null
+}
